@@ -1,0 +1,64 @@
+{
+  "expo": {
+    "name": "Brasa",
+    "slug": "deef-delivery",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/ios/icons/ios-icon-1024.png",
+    "scheme": "deefdelivery",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "icon": "./assets/images/ios/icons/ios-icon-1024.png"
+    },
+    "android": {
+      "icon": "./assets/images/android/icons/android-icon-512.png",
+      "adaptiveIcon": {
+        "backgroundColor": "#DB4123",
+        "foregroundImage": "./assets/images/splash-icon.png",
+        "monochromeImage": "./assets/images/splash-icon.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "server",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#DB4123",
+          "imageWidth": 96,
+          "android": {
+            "backgroundColor": "#DB4123",
+            "image": "./assets/images/splash-icon.png",
+            "imageWidth": 96,
+            "resizeMode": "contain"
+          },
+          "ios": {
+            "backgroundColor": "#DB4123",
+            "image": "./assets/images/ios/splash/ios-splash-1242x2688.png",
+            "tabletImage": "./assets/images/ios/splash/ios-splash-2732x2732.png",
+            "enableFullScreenImage_legacy": true,
+            "resizeMode": "cover"
+          }
+        }
+      ],
+      "expo-sqlite",
+      "expo-font",
+      "expo-secure-store",
+      "expo-notifications",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Permitir que o Brasa acesse sua localização para preencher o endereço de casa."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
