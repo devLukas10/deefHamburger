@@ -1,5 +1,4 @@
 import { AnimatedBox } from "@/components/Animated/AnimatedBox";
-import { Skeleton } from "@/components/Skeleton/Skeleton";
 import { getActiveCustomerOrder, updateOrderStatus } from "@/services/orderService";
 import { recordOrderStatusNotification } from "@/services/orderSimulationService";
 import { SIMULATED_MINUTE_MS } from "@/constants/orderSimulation";
@@ -48,7 +47,6 @@ export default function OrdersScreen() {
     app: number;
   } | null>(null);
   const [order, setOrder] = useState<OrderRecord | null>(null);
-  const [isLoading, setIsLoading] = useState(false);
   const [errorMessage, setErrorMessage] = useState("");
   const previousOrderId = useRef<string | null>(null);
   const orderCreatedAt = order?.createdAt;
@@ -56,7 +54,6 @@ export default function OrdersScreen() {
   useFocusEffect(
     useCallback(() => {
       let active = true;
-      setIsLoading(true);
       setErrorMessage("");
       getActiveCustomerOrder()
         .then((activeOrder) => {
@@ -77,9 +74,6 @@ export default function OrdersScreen() {
                 : "Não foi possível carregar o pedido ativo.",
             );
           }
-        })
-        .finally(() => {
-          if (active) setIsLoading(false);
         });
       return () => {
         active = false;

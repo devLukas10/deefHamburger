@@ -14,8 +14,7 @@ checkout, acompanhamento de pedidos, perfil e notificações.
 - Cadastro, login e recuperação de acesso demonstrativos.
 - Catálogo de produtos, categorias, busca e favoritos.
 - Carrinho, cupom e checkout com Express, Paypay, cartão ou dinheiro na entrega.
-- Endereço de entrega e acompanhamento dos pedidos.
-- Acompanhamento e histórico de pedidos com atualização simulada de status.
+- Endereço, acompanhamento e histórico de pedidos com atualização simulada de status.
 - Notificações locais relacionadas aos pedidos.
 - Perfil, preferências e cartão salvo para demonstração.
 
@@ -107,5 +106,4 @@ Dependências e materiais de terceiros podem ter licenças próprias; verifique-
 antes de reutilizar esses itens.
 
 Precisa de ajuda com uma implementação, integração com API ou personalização?
-Abra uma [Issue no repositório](https://github.com/devLukas10/csport/issues) ou
 entre em contato pelo [GitHub](https://github.com/devLukas10).

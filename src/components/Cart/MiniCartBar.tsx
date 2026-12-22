@@ -51,20 +51,22 @@ export function MiniCartBar() {
       lastSeenAddVersion.current = cartAddVersion;
 
       if (!isCartScreen) {
-        setIsVisible(true);
+        const showTimeout = setTimeout(() => setIsVisible(true), 0);
         if (hideTimeout.current) clearTimeout(hideTimeout.current);
         hideTimeout.current = setTimeout(
           () => setIsVisible(false),
           AUTO_HIDE_DELAY,
         );
+        return () => clearTimeout(showTimeout);
       }
     }
   }, [cartAddVersion, isCartScreen]);
 
   useEffect(() => {
     if (isCartScreen) {
-      setIsVisible(false);
       if (hideTimeout.current) clearTimeout(hideTimeout.current);
+      const dismissTimeout = setTimeout(() => setIsVisible(false), 0);
+      return () => clearTimeout(dismissTimeout);
     }
   }, [isCartScreen]);
 

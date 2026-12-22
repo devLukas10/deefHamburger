@@ -1,4 +1,3 @@
-import { useColorScheme } from "nativewind";
 import React from "react";
 import { View } from "react-native";
 import BackButton from "../Button/BackButton";
@@ -22,7 +21,6 @@ export default function AppHeader({
   centerTitle,
   isGlass = false,
 }: appHeaderType) {
-  const { colorScheme } = useColorScheme();
   return (
     <View className="flex-row items-center justify-between gap-4">
       {centerTitle ? (

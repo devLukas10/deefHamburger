@@ -18,7 +18,6 @@ import {
 export default function SignupScreen() {
   const router = useRouter();
   const { beginOtpFlow } = useOtpFlow();
-  const [hasScrolled, setHasScrolled] = useState(false);
   const [phone, setPhone] = useState("");
   const [phoneError, setPhoneError] = useState("");
   const [isLoading, setIsLoading] = useState(false);
@@ -55,9 +54,7 @@ export default function SignupScreen() {
     <TouchableWithoutFeedback onPress={Keyboard.dismiss} accessible={false}>
       <View className="flex-1 bg-whte">
         <View
-          className={`absolute top-0 z-10 w-screen px-4 pb-4 pt-12 ${
-            hasScrolled ? "bg-white/10" : "bg-transparent"
-          }`}
+          className="absolute top-0 z-10 w-screen bg-transparent px-4 pb-4 pt-12"
         >
           <TouchableOpacity
             className="w-10 h-10 bg-white/20 rounded-full items-center justify-center"
