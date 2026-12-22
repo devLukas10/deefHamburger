@@ -41,8 +41,8 @@ de pagamentos e não deve ser usado para transações reais.
 ## Executar localmente
 
 ```bash
-git clone https://github.com/devLukas10/csport.git
-cd csport
+git clone https://github.com/devLukas10/deefHamburger.git
+cd deefHamburger
 npm install
 npx expo start
 ```
